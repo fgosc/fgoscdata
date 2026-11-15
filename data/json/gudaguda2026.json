@@ -546,6 +546,204 @@
         "shortname": "【GUNMA巡り】青水伝説を語る会"
     },
     {
+        "id": 94164107,
+        "name": "【GUNMA巡り】青き洞窟うどん",
+        "place": "",
+        "chapter": "",
+        "category": "",
+        "qp": 11280,
+        "drop": [
+            {
+                "id": 9409690,
+                "name": "いざ、尋常に川中島！？",
+                "type": "Craft Essence",
+                "dropPriority": 90050
+            },
+            {
+                "id": 9809900,
+                "name": "概念礼装EXPカード：ヤマタイガールズ！",
+                "type": "Craft Essence",
+                "dropPriority": 90040
+            },
+            {
+                "id": 6539,
+                "name": "暁光炉心",
+                "type": "Item",
+                "dropPriority": 8406
+            },
+            {
+                "id": 6559,
+                "name": "ユニバーサルキューブ",
+                "type": "Item",
+                "dropPriority": 8323
+            },
+            {
+                "id": 6526,
+                "name": "追憶の貝殻",
+                "type": "Item",
+                "dropPriority": 8308
+            },
+            {
+                "id": 6204,
+                "name": "騎の秘石",
+                "type": "Item",
+                "dropPriority": 6297
+            },
+            {
+                "id": 6205,
+                "name": "術の秘石",
+                "type": "Item",
+                "dropPriority": 6296
+            },
+            {
+                "id": 6206,
+                "name": "殺の秘石",
+                "type": "Item",
+                "dropPriority": 6295
+            },
+            {
+                "id": 6207,
+                "name": "狂の秘石",
+                "type": "Item",
+                "dropPriority": 6294
+            },
+            {
+                "id": 6004,
+                "name": "騎の輝石",
+                "type": "Item",
+                "dropPriority": 6097
+            },
+            {
+                "id": 6005,
+                "name": "術の輝石",
+                "type": "Item",
+                "dropPriority": 6096
+            },
+            {
+                "id": 6006,
+                "name": "殺の輝石",
+                "type": "Item",
+                "dropPriority": 6095
+            },
+            {
+                "id": 6007,
+                "name": "狂の輝石",
+                "type": "Item",
+                "dropPriority": 6094
+            },
+            {
+                "id": 7104,
+                "name": "ライダーモニュメント",
+                "type": "Item",
+                "dropPriority": 5297
+            },
+            {
+                "id": 7105,
+                "name": "キャスターモニュメント",
+                "type": "Item",
+                "dropPriority": 5296
+            },
+            {
+                "id": 7106,
+                "name": "アサシンモニュメント",
+                "type": "Item",
+                "dropPriority": 5295
+            }
+        ],
+        "dropItemNum": -1,
+        "shortname": "【GUNMA巡り】青き洞窟うどん"
+    },
+    {
+        "id": 94164108,
+        "name": "【GUNMA巡り】山頂にて響けこだま",
+        "place": "",
+        "chapter": "",
+        "category": "",
+        "qp": 13536,
+        "drop": [
+            {
+                "id": 9409690,
+                "name": "いざ、尋常に川中島！？",
+                "type": "Craft Essence",
+                "dropPriority": 90050
+            },
+            {
+                "id": 9809900,
+                "name": "概念礼装EXPカード：ヤマタイガールズ！",
+                "type": "Craft Essence",
+                "dropPriority": 90040
+            },
+            {
+                "id": 6558,
+                "name": "黄金釜",
+                "type": "Item",
+                "dropPriority": 8510
+            },
+            {
+                "id": 6526,
+                "name": "追憶の貝殻",
+                "type": "Item",
+                "dropPriority": 8308
+            },
+            {
+                "id": 6513,
+                "name": "隕蹄鉄",
+                "type": "Item",
+                "dropPriority": 8305
+            },
+            {
+                "id": 6207,
+                "name": "狂の秘石",
+                "type": "Item",
+                "dropPriority": 6294
+            },
+            {
+                "id": 6107,
+                "name": "狂の魔石",
+                "type": "Item",
+                "dropPriority": 6194
+            },
+            {
+                "id": 6007,
+                "name": "狂の輝石",
+                "type": "Item",
+                "dropPriority": 6094
+            },
+            {
+                "id": 7107,
+                "name": "バーサーカーモニュメント",
+                "type": "Item",
+                "dropPriority": 5294
+            },
+            {
+                "id": 94164003,
+                "name": "GUNMA温泉ポイント",
+                "type": "Point",
+                "dropPriority": 3003
+            },
+            {
+                "id": 94164002,
+                "name": "YAKIまんじゅう",
+                "type": "Item",
+                "dropPriority": 2002
+            },
+            {
+                "id": 94164001,
+                "name": "SHIMONITAネギ",
+                "type": "Item",
+                "dropPriority": 2001
+            },
+            {
+                "id": 94164000,
+                "name": "MISOおでん",
+                "type": "Item",
+                "dropPriority": 2000
+            }
+        ],
+        "dropItemNum": -1,
+        "shortname": "【GUNMA巡り】山頂にて響けこだま"
+    },
+    {
         "id": 94164204,
         "name": "スラノッブの群れ ぷにぷに戦〔ねばねば級〕",
         "place": "",
