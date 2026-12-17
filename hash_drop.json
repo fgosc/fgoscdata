@@ -1434,6 +1434,7 @@
         "type": "Craft Essence",
         "rarity": 5,
         "name": "開拓の鬼",
+        "name_eng": "Pioneering Oni",
         "shortname": "礼装",
         "phash": "123a76f7c5c5a402",
         "phash_narrow": "123a32535de10d8d",
@@ -1444,6 +1445,7 @@
         "type": "Craft Essence",
         "rarity": 5,
         "name": "December 23rd",
+        "name_eng": "December 23rd",
         "shortname": "礼装",
         "phash": "a386ceea717e89e5",
         "phash_narrow": "22068ee35a992d06",
@@ -1454,6 +1456,7 @@
         "type": "Craft Essence",
         "rarity": 5,
         "name": "シークレット・ミッション",
+        "name_eng": "Secret Mission",
         "phash": "f16ab15e53360ab4",
         "phash_narrow": "51e0ecd7f14e05fb",
         "dropPriority": 9005
@@ -1760,6 +1763,25 @@
         "shortname": "礼装",
         "phash": "c5992906d3edc1d7",
         "phash_narrow": "c5b92c16b829bab6",
+        "dropPriority": 9005
+    },
+    {
+        "id": 9409790,
+        "type": "Craft Essence",
+        "rarity": 5,
+        "name": "容赦なく完全に",
+        "phash": "cce119b0a787a8c7",
+        "phash_narrow": "c67918b017e84d60",
+        "dropPriority": 9005
+    },
+    {
+        "id": 9409830,
+        "type": "Craft Essence",
+        "rarity": 5,
+        "name": "白雪と共に",
+        "shortname": "礼装",
+        "phash": "33f1cceeb9728d2e",
+        "phash_narrow": "33f1ccecf1cf4634",
         "dropPriority": 9005
     },
     {
@@ -7131,6 +7153,7 @@
         "rarity": 3,
         "phash": "560cad990319c113",
         "name": "デコペンキ",
+        "name_eng": "Decorative Paint",
         "shortname": "ペンキ",
         "dropPriority": 2003,
         "phash_battle": "5e2c8d03810b5b1b"
@@ -7142,6 +7165,7 @@
         "rarity": 3,
         "phash": "b60143b0994fe0f9",
         "name": "ツタンごはん",
+        "name_eng": "King Tut Meal",
         "dropPriority": 2004
     },
     {
@@ -7151,6 +7175,7 @@
         "rarity": 3,
         "phash": "5e03e5961825d36c",
         "name": "マイナーメット",
+        "name_eng": "Miner's Helmet",
         "dropPriority": 2001
     },
     {
@@ -7170,6 +7195,7 @@
         "rarity": 3,
         "phash": "b603054053aba352",
         "name": "クロネコティーカップ",
+        "name_eng": "Black Cat Teacup",
         "shortname": "ティーカップ",
         "dropPriority": 2003,
         "phash_battle": "b60d417381c30e54"
@@ -7181,6 +7207,7 @@
         "rarity": 3,
         "phash": "da8523583906e139",
         "name": "クリスマストゥーシューズ",
+        "name_eng": "Christmas Pointe Shoes",
         "dropPriority": 2004
     },
     {
@@ -7190,6 +7217,7 @@
         "rarity": 3,
         "phash": "7e0683f86c0f36d3",
         "name": "バレエ鑑賞チケット",
+        "name_eng": "Ballet Ticket",
         "shortname": "チケット",
         "dropPriority": 2006,
         "phash_battle": "7603b16c06d27d1d"
@@ -7201,6 +7229,7 @@
         "rarity": 3,
         "phash": "8e48d26c4ee4c366",
         "name": "サンタユーゴ",
+        "name_eng": "Santa Hugo",
         "dropPriority": 2007
     },
     {
@@ -7712,6 +7741,44 @@
         "phash": "5601a1d86ac61423",
         "name": "ヒラグモちゃん",
         "dropPriority": 2004
+    },
+    {
+        "id": 94165403,
+        "type": "Item",
+        "background": "gold",
+        "rarity": 3,
+        "phash": "3683e13486e84948",
+        "name": "ゴシックベル",
+        "shortname": "Gベル",
+        "dropPriority": 2003
+    },
+    {
+        "id": 94165404,
+        "type": "Item",
+        "background": "gold",
+        "rarity": 3,
+        "phash": "5e49a1a3235261c6",
+        "name": "ステンドケーキ",
+        "shortname": "Sケーキ",
+        "dropPriority": 2004
+    },
+    {
+        "id": 94165405,
+        "type": "Item",
+        "background": "gold",
+        "rarity": 3,
+        "phash": "7603a93693cc1963",
+        "name": "わるい子くつした",
+        "dropPriority": 2005
+    },
+    {
+        "id": 94165407,
+        "type": "Item",
+        "background": "gold",
+        "rarity": 3,
+        "phash": "56d06092532363a6",
+        "name": "無垢のペンダント",
+        "dropPriority": 2007
     },
     {
         "id": 3,
@@ -9165,6 +9232,7 @@
         "rarity": 2,
         "phash": "fe8115eb011cc1b0",
         "name": "ガイドロープ",
+        "name_eng": "Guide Rope",
         "shortname": "ロープ",
         "dropPriority": 2002,
         "phash_battle": "b6156b0508c1c34a"
@@ -9176,6 +9244,7 @@
         "rarity": 2,
         "phash": "7689adf68a5a6924",
         "name": "クラフトストーン",
+        "name_eng": "Craft Stone",
         "shortname": "Cストーン",
         "dropPriority": 2006,
         "phash_battle": "7289245a69a49450"
@@ -9187,6 +9256,7 @@
         "rarity": 2,
         "phash": "7689ad7606586904",
         "name": "クラフトウッド",
+        "name_eng": "Craft Wood",
         "shortname": "Cウッド",
         "dropPriority": 2005,
         "phash_battle": "7289241269249258"
@@ -9198,6 +9268,7 @@
         "rarity": 2,
         "phash": "56c9ad3c01584914",
         "name": "クラフトメタル",
+        "name_eng": "Craft Metal",
         "shortname": "Cメタル",
         "dropPriority": 2007,
         "phash_battle": "56853413690e1340"
@@ -9209,6 +9280,7 @@
         "rarity": 2,
         "phash": "db0ab5cc4e719fbc",
         "name": "メリーフォーク",
+        "name_eng": "Merry Fork",
         "shortname": "フォーク",
         "dropPriority": 2002,
         "phash_battle": "8a308d6a95a4a594"
@@ -9432,6 +9504,16 @@
         "shortname": "Sネギ",
         "dropPriority": 2001,
         "phash_battle": "16182932a9a69195"
+    },
+    {
+        "id": 94165402,
+        "type": "Item",
+        "background": "silver",
+        "rarity": 2,
+        "phash": "fc820b360bf8b20c",
+        "name": "シェイドクッキー",
+        "shortname": "Sクッキー",
+        "dropPriority": 2002
     },
     {
         "id": 4,
@@ -10409,6 +10491,7 @@
         "rarity": 1,
         "phash": "f8811e79c40240a5",
         "name": "デザインノート",
+        "name_eng": "Design Notebook",
         "shortname": "ノート",
         "dropPriority": 2001,
         "phash_battle": "e00ffe8502e1e231"
@@ -10420,6 +10503,7 @@
         "rarity": 1,
         "phash": "6a15c487e02d3c92",
         "name": "ホーリープレート",
+        "name_eng": "Holly Plate",
         "shortname": "Hプレート",
         "dropPriority": 2001,
         "phash_battle": "2a57d6a43d0625d6"
@@ -10610,6 +10694,16 @@
         "shortname": "おでん",
         "dropPriority": 2000,
         "phash_battle": "7c07e12959d21204"
+    },
+    {
+        "id": 94165401,
+        "type": "Item",
+        "background": "bronze",
+        "rarity": 1,
+        "phash": "16a1492542500014",
+        "name": "ノワールキャンドル",
+        "shortname": "Nキャンドル",
+        "dropPriority": 2001
     },
     {
         "id": 1,
