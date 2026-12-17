@@ -7759,7 +7759,6 @@
         "rarity": 3,
         "phash": "5e49a1a3235261c6",
         "name": "ステンドケーキ",
-        "shortname": "Sケーキ",
         "dropPriority": 2004
     },
     {
@@ -7769,6 +7768,7 @@
         "rarity": 3,
         "phash": "7603a93693cc1963",
         "name": "わるい子くつした",
+        "shortname": "Wくつした",
         "dropPriority": 2005
     },
     {
