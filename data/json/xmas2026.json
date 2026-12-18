@@ -238,5 +238,101 @@
         ],
         "dropItemNum": -1,
         "shortname": "黒くつした集め 愛のランドマークツリー"
+    },
+    {
+        "id": 94165505,
+        "name": "黒くつした集め 一族総出のクリスマスパレード",
+        "place": "",
+        "chapter": "",
+        "category": "",
+        "qp": 7900,
+        "drop": [
+            {
+                "id": 9409830,
+                "name": "白雪と共に",
+                "type": "Craft Essence",
+                "dropPriority": 90050
+            },
+            {
+                "id": 6546,
+                "name": "悠久の実",
+                "type": "Item",
+                "dropPriority": 8407
+            },
+            {
+                "id": 6551,
+                "name": "黄昏の儀式剣",
+                "type": "Item",
+                "dropPriority": 8107
+            },
+            {
+                "id": 6104,
+                "name": "騎の魔石",
+                "type": "Item",
+                "dropPriority": 6197
+            },
+            {
+                "id": 6004,
+                "name": "騎の輝石",
+                "type": "Item",
+                "dropPriority": 6097
+            },
+            {
+                "id": 7104,
+                "name": "ライダーモニュメント",
+                "type": "Item",
+                "dropPriority": 5297
+            },
+            {
+                "id": 94165405,
+                "name": "わるい子くつした",
+                "type": "Item",
+                "dropPriority": 2005
+            },
+            {
+                "id": 94165402,
+                "name": "シェイドクッキー",
+                "type": "Item",
+                "dropPriority": 2002
+            },
+            {
+                "id": 94165401,
+                "name": "ノワールキャンドル",
+                "type": "Item",
+                "dropPriority": 2001
+            }
+        ],
+        "dropItemNum": -1,
+        "shortname": "黒くつした集め 一族総出のクリスマスパレード"
+    },
+    {
+        "id": 94165600,
+        "name": "アンチクリスマスにも祝福を",
+        "place": "",
+        "chapter": "",
+        "category": "",
+        "qp": 6400,
+        "drop": [
+            {
+                "id": 6554,
+                "name": "黒曜鋭刃",
+                "type": "Item",
+                "dropPriority": 8109
+            },
+            {
+                "id": 6007,
+                "name": "狂の輝石",
+                "type": "Item",
+                "dropPriority": 6094
+            },
+            {
+                "id": 94165403,
+                "name": "ゴシックベル",
+                "type": "Item",
+                "dropPriority": 2003
+            }
+        ],
+        "dropItemNum": -1,
+        "shortname": "アンチクリスマスにも祝福を"
     }
 ]
