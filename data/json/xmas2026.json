@@ -306,6 +306,72 @@
         "shortname": "黒くつした集め 一族総出のクリスマスパレード"
     },
     {
+        "id": 94165506,
+        "name": "黒くつした集め 聖夜も門番は休まない",
+        "place": "",
+        "chapter": "",
+        "category": "",
+        "qp": 8400,
+        "drop": [
+            {
+                "id": 9409830,
+                "name": "白雪と共に",
+                "type": "Craft Essence",
+                "dropPriority": 90050
+            },
+            {
+                "id": 6525,
+                "name": "智慧のスカラベ",
+                "type": "Item",
+                "dropPriority": 8503
+            },
+            {
+                "id": 6538,
+                "name": "閑古鈴",
+                "type": "Item",
+                "dropPriority": 8314
+            },
+            {
+                "id": 6203,
+                "name": "槍の秘石",
+                "type": "Item",
+                "dropPriority": 6298
+            },
+            {
+                "id": 6103,
+                "name": "槍の魔石",
+                "type": "Item",
+                "dropPriority": 6198
+            },
+            {
+                "id": 7103,
+                "name": "ランサーモニュメント",
+                "type": "Item",
+                "dropPriority": 5298
+            },
+            {
+                "id": 94165405,
+                "name": "わるい子くつした",
+                "type": "Item",
+                "dropPriority": 2005
+            },
+            {
+                "id": 94165403,
+                "name": "ゴシックベル",
+                "type": "Item",
+                "dropPriority": 2003
+            },
+            {
+                "id": 94165402,
+                "name": "シェイドクッキー",
+                "type": "Item",
+                "dropPriority": 2002
+            }
+        ],
+        "dropItemNum": -1,
+        "shortname": "黒くつした集め 聖夜も門番は休まない"
+    },
+    {
         "id": 94165600,
         "name": "アンチクリスマスにも祝福を",
         "place": "",
