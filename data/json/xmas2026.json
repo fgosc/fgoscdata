@@ -372,6 +372,78 @@
         "shortname": "黒くつした集め 聖夜も門番は休まない"
     },
     {
+        "id": 94165507,
+        "name": "黒くつした集め 秘伝のホットワイン造り",
+        "place": "",
+        "chapter": "",
+        "category": "",
+        "qp": 8900,
+        "drop": [
+            {
+                "id": 9409830,
+                "name": "白雪と共に",
+                "type": "Craft Essence",
+                "dropPriority": 90050
+            },
+            {
+                "id": 6531,
+                "name": "奇奇神酒",
+                "type": "Item",
+                "dropPriority": 8505
+            },
+            {
+                "id": 6511,
+                "name": "禁断の頁",
+                "type": "Item",
+                "dropPriority": 8303
+            },
+            {
+                "id": 6205,
+                "name": "術の秘石",
+                "type": "Item",
+                "dropPriority": 6296
+            },
+            {
+                "id": 6105,
+                "name": "術の魔石",
+                "type": "Item",
+                "dropPriority": 6196
+            },
+            {
+                "id": 6005,
+                "name": "術の輝石",
+                "type": "Item",
+                "dropPriority": 6096
+            },
+            {
+                "id": 7105,
+                "name": "キャスターモニュメント",
+                "type": "Item",
+                "dropPriority": 5296
+            },
+            {
+                "id": 94165405,
+                "name": "わるい子くつした",
+                "type": "Item",
+                "dropPriority": 2005
+            },
+            {
+                "id": 94165403,
+                "name": "ゴシックベル",
+                "type": "Item",
+                "dropPriority": 2003
+            },
+            {
+                "id": 94165401,
+                "name": "ノワールキャンドル",
+                "type": "Item",
+                "dropPriority": 2001
+            }
+        ],
+        "dropItemNum": -1,
+        "shortname": "黒くつした集め 秘伝のホットワイン造り"
+    },
+    {
         "id": 94165600,
         "name": "アンチクリスマスにも祝福を",
         "place": "",
