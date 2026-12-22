@@ -510,6 +510,78 @@
         "shortname": "黒くつした集め 迫真の王様劇"
     },
     {
+        "id": 94165509,
+        "name": "黒くつした集め サイレントナイト・パトロール",
+        "place": "",
+        "chapter": "",
+        "category": "",
+        "qp": 11280,
+        "drop": [
+            {
+                "id": 9409830,
+                "name": "白雪と共に",
+                "type": "Craft Essence",
+                "dropPriority": 90050
+            },
+            {
+                "id": 6562,
+                "name": "天命の聖水",
+                "type": "Item",
+                "dropPriority": 8513
+            },
+            {
+                "id": 6527,
+                "name": "万死の毒針",
+                "type": "Item",
+                "dropPriority": 8202
+            },
+            {
+                "id": 6206,
+                "name": "殺の秘石",
+                "type": "Item",
+                "dropPriority": 6295
+            },
+            {
+                "id": 6006,
+                "name": "殺の輝石",
+                "type": "Item",
+                "dropPriority": 6095
+            },
+            {
+                "id": 7106,
+                "name": "アサシンモニュメント",
+                "type": "Item",
+                "dropPriority": 5295
+            },
+            {
+                "id": 94165405,
+                "name": "わるい子くつした",
+                "type": "Item",
+                "dropPriority": 2005
+            },
+            {
+                "id": 94165403,
+                "name": "ゴシックベル",
+                "type": "Item",
+                "dropPriority": 2003
+            },
+            {
+                "id": 94165402,
+                "name": "シェイドクッキー",
+                "type": "Item",
+                "dropPriority": 2002
+            },
+            {
+                "id": 94165401,
+                "name": "ノワールキャンドル",
+                "type": "Item",
+                "dropPriority": 2001
+            }
+        ],
+        "dropItemNum": -1,
+        "shortname": "黒くつした集め サイレントナイト・パトロール"
+    },
+    {
         "id": 94165600,
         "name": "アンチクリスマスにも祝福を",
         "place": "",
