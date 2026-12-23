@@ -582,6 +582,84 @@
         "shortname": "黒くつした集め サイレントナイト・パトロール"
     },
     {
+        "id": 94165510,
+        "name": "黒くつした集め 尽きせぬ祝宴",
+        "place": "",
+        "chapter": "",
+        "category": "",
+        "qp": 13536,
+        "drop": [
+            {
+                "id": 9409830,
+                "name": "白雪と共に",
+                "type": "Craft Essence",
+                "dropPriority": 90050
+            },
+            {
+                "id": 6518,
+                "name": "精霊根",
+                "type": "Item",
+                "dropPriority": 8502
+            },
+            {
+                "id": 6557,
+                "name": "終の花",
+                "type": "Item",
+                "dropPriority": 8322
+            },
+            {
+                "id": 6202,
+                "name": "弓の秘石",
+                "type": "Item",
+                "dropPriority": 6299
+            },
+            {
+                "id": 6102,
+                "name": "弓の魔石",
+                "type": "Item",
+                "dropPriority": 6199
+            },
+            {
+                "id": 6002,
+                "name": "弓の輝石",
+                "type": "Item",
+                "dropPriority": 6099
+            },
+            {
+                "id": 7102,
+                "name": "アーチャーモニュメント",
+                "type": "Item",
+                "dropPriority": 5299
+            },
+            {
+                "id": 94165405,
+                "name": "わるい子くつした",
+                "type": "Item",
+                "dropPriority": 2005
+            },
+            {
+                "id": 94165403,
+                "name": "ゴシックベル",
+                "type": "Item",
+                "dropPriority": 2003
+            },
+            {
+                "id": 94165402,
+                "name": "シェイドクッキー",
+                "type": "Item",
+                "dropPriority": 2002
+            },
+            {
+                "id": 94165401,
+                "name": "ノワールキャンドル",
+                "type": "Item",
+                "dropPriority": 2001
+            }
+        ],
+        "dropItemNum": -1,
+        "shortname": "黒くつした集め 尽きせぬ祝宴"
+    },
+    {
         "id": 94165600,
         "name": "アンチクリスマスにも祝福を",
         "place": "",
